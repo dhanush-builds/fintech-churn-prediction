@@ -5,7 +5,8 @@ likely to churn (become inactive) in the next 90 days, so the business can
 contact them before they leave.
 
 **Domain:** FinTech / Banking analytics  
-**Tools:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn, MySQL, Streamlit
+**Tools:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn, MySQL, Streamlit  
+**Live app:** https://savings-churn-predictor.streamlit.app/
 
 ## 1. Problem statement
 Customers slowly reduce their activity and then stop using the savings
