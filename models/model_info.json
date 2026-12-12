@@ -1,0 +1,12 @@
+{
+  "best_model": "Random Forest",
+  "threshold": 0.5,
+  "test_scores": {
+    "Accuracy": 0.7762,
+    "Precision": 0.1156,
+    "Recall": 0.523,
+    "F1": 0.1894,
+    "ROC-AUC": 0.731,
+    "PR-AUC": 0.1808
+  }
+}
